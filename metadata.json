@@ -1,0 +1,7 @@
+{
+  "name": "Field Studies Gear Checkout",
+  "description": "A state-of-the-art gear checkout system for university outdoor programs, featuring a robust state machine flow and tablet-optimized UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
